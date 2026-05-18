@@ -8,7 +8,7 @@ import sys
 
 
 
-n = input();
+n = int(input());
 if n%2!=0:
     print("Weird")
 else:
